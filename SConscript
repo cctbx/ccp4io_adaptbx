@@ -183,7 +183,7 @@ env_etc.ccp4io_lib = "ccp4io"
 
 if not libtbx.env.module_is_installed("ccp4io"):
   env.StaticLibrary(target='#lib/ccp4io', source=source)
-  if (    libtbx.env.has_module("boost")
+  if (    libtbx.env.has_module("boost_adaptbx")
       and not env_etc.no_boost_python):
     Import( "env_no_includes_boost_python_ext" )
     sources = [ "#ccp4io_adaptbx/ext.cpp" ]
